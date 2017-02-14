@@ -5,3 +5,16 @@ sindhu(wordpress)
 khizra(graphics)
 zarmeen(ux design)
 bakhtawar(design)
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>My First Heading</h1>
+<h2>This is heading 2</h2>
+<h3>This is heading 3</h3>
+<p>My first paragraph.</p>
+<a href="http://www.w3schools.com">This is a link</a>
+<img src="w3schools.jpg" alt="W3Schools.com" width="104" height="142">
+
+</body>
+</html>
